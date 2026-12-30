@@ -150,18 +150,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 66.1** — strong · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 54.7** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 86.7 |
-| Contract quality | 53.9 |
-| Contract governance | 79.1 |
-| Operational transparency | 43.3 |
-| Developer ergonomics | 71.4 |
-| Access clarity | 59.1 |
+| Contract quality | 25.5 |
+| Contract governance | 35.6 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 72.1 |
+| Access clarity | 61.7 |
 
-**Agent readiness 51.6** — agent-ready (gated down from agent-native)
+**Agent readiness 52.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
